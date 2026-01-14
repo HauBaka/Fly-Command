@@ -1,0 +1,22 @@
+{
+    "Group": "haubaka",
+    "Name": "FlyCommand",
+    "Version": "0.0.1",
+    "Description": "An example Fly command plugin for HyTale!",
+    "Authors": [
+        {
+            "Name": "haubaka"
+        }
+    ],
+    "Website": "haubaka.xyz",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "xyz.haubaka.plugin.Main",
+    "IncludesAssetPack": true
+}
